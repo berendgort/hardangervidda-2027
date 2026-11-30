@@ -423,6 +423,120 @@
       padding: 0.2rem 0;
     }
 
+    .car-photo {
+      margin: 0;
+    }
+
+    .car-1-top {
+      display: grid;
+      gap: 1.1rem;
+      align-items: start;
+      margin-bottom: 1.1rem;
+    }
+
+    @media (min-width: 780px) {
+      .car-1-top {
+        grid-template-columns: 320px minmax(0, 1fr);
+      }
+    }
+
+    .car-photo img {
+      display: block;
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+
+    .car-photo figcaption {
+      margin-top: 0.4rem;
+      font-size: 0.76rem;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+
+    .car-1-text p {
+      margin: 0 0 0.6rem;
+    }
+
+    .car-1-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .car-1-facts {
+      margin: 0.9rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.35rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .car-1-facts li {
+      padding-left: 1.1rem;
+      position: relative;
+    }
+
+    .car-1-facts li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--ember);
+    }
+
+    .car-1-card .badge {
+      margin-bottom: 0.5rem;
+    }
+
+    .car-1-card .times-table {
+      margin-bottom: 0;
+    }
+
+    .car-1-card .times-table th:first-child {
+      width: 46%;
+    }
+
+    .car-1-card .times-table td:nth-child(2),
+    .car-1-card .times-table td:nth-child(3) {
+      white-space: nowrap;
+    }
+
+    @media (max-width: 600px) {
+      .car-1-card .times-table {
+        min-width: 0;
+        table-layout: fixed;
+        font-size: 0.82rem;
+      }
+
+      .car-1-card .times-table th:first-child {
+        width: 46%;
+      }
+
+      .car-1-card .times-table th:nth-child(2),
+      .car-1-card .times-table th:nth-child(3) {
+        width: 27%;
+      }
+
+      .car-1-card .route-note {
+        display: none;
+      }
+
+      .car-1-card .times-table th,
+      .car-1-card .times-table td,
+      .car-1-card .times-table td:nth-child(2),
+      .car-1-card .times-table td:nth-child(3) {
+        white-space: normal;
+        padding-left: 0.55rem;
+        padding-right: 0.55rem;
+      }
+    }
+
     .badge {
       display: inline-block;
       font-size: 11px;
@@ -1361,17 +1475,61 @@
     <!-- 3 TRAVEL -->
     <section id="travel" class="tab-section">
       <h2 class="pane-heading">Flights &amp; Mountain Route</h2>
-      <p class="pane-lead">Flights to Oslo Gardermoen (OSL), followed by a scenic 3.5 hour mountain drive along Route 7.</p>
 
-      <div class="info-card highlight" style="margin-bottom: 1.5rem;">
-        <span class="badge ember">Booked</span>
-        <h4>Car 1: Peugeot 508 SW with roof box (Berend)</h4>
-        <p>Booked on Getaround: estate car with winter tyres and a roof box for the skis. Handover at Oslo Gardermoen, short-term parking right outside arrivals. <strong>Probably shared with Pieter (and Hanne).</strong></p>
-        <ul>
-          <li><strong>Fri 2 Apr:</strong> Pieter lands 15:30 (from AMS), Berend and Dienke land 18:55 (from BCN). Car pickup 19:30, then straight up to the cabin.</li>
-          <li><strong>Sun 11 Apr:</strong> leave Haugastøl 08:30, car back at the airport 13:30. Pieter flies 15:25, Berend and Dienke 16:25.</li>
-        </ul>
+      <div class="info-card highlight car-1-card" style="margin-bottom: 1.5rem;">
+        <span class="badge ember">Car 1 &middot; Booked</span>
+        <h4>Car 1: Peugeot 508 SW with roof box &mdash; Berend, Dienke, Pieter, Hanne</h4>
+        <div class="car-1-top">
+          <figure class="car-photo">
+            <img src="car-1-peugeot-508-sw.jpg" alt="Black Peugeot 508 SW estate with winter tyres and a Packline roof box, parked on snow in Norway" loading="lazy" />
+            <figcaption>The actual Car 1: black Peugeot 508 SW, winter tyres, Packline roof box. Getaround, handover at OSL arrivals.</figcaption>
+          </figure>
+          <div class="car-1-text">
+            <p><strong>Four people in Car 1:</strong> Berend and Dienke from Barcelona, Pieter and Hanne from Amsterdam.</p>
+            <p>Skis in the roof box, soft duffels only in the boot. Pieter and Hanne land 1 h 05 min before Berend and Dienke, so they wait at arrivals, then all four drive up Route 7 together.</p>
+            <ul class="car-1-facts">
+              <li>Estate with winter tyres and a Packline roof box for the skis</li>
+              <li>Handover at OSL arrivals, short-term parking right outside</li>
+              <li>1,400 km included, enough for the airport run plus a week of wind chasing</li>
+            </ul>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table times-table">
+            <thead>
+              <tr>
+                <th>Car 1</th>
+                <th>Fri 2 Apr</th>
+                <th>Sun 11 Apr</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Berend + Dienke</strong> <span class="route-note">(BCN &harr; OSL)</span></td>
+                <td>13:10 &rarr; <strong>16:35</strong></td>
+                <td><strong>16:25</strong> &rarr; 19:45</td>
+              </tr>
+              <tr>
+                <td><strong>Pieter + Hanne</strong> <span class="route-note">(AMS &harr; OSL)</span></td>
+                <td>13:45 &rarr; <strong>15:30</strong></td>
+                <td><strong>15:25</strong> &rarr; 17:20</td>
+              </tr>
+              <tr>
+                <td><strong>Car pickup / drop-off</strong> <span class="route-note">(OSL arrivals)</span></td>
+                <td><strong>17:15</strong></td>
+                <td>back <strong>13:30</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Cabins</strong> <span class="route-note">(Haugast&oslash;l / Ustaoset)</span></td>
+                <td>arrive about <strong>21:35</strong></td>
+                <td>leave <strong>08:30</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
+
+      <p class="pane-lead">Flights to Oslo Gardermoen (OSL), followed by a scenic 3.5 hour mountain drive along Route 7.</p>
 
       <p>Riders arrive from Barcelona, Amsterdam, and Zurich. We coordinate arrival windows so cars can head up to our <a href="#houses">cabins in Ustaoset and Haugastøl</a> together. If you plan to bring ski bags on your flight, review sports luggage options against <a href="#rentals">on-site ski rentals</a> and check the <a href="#pack">packing list</a>.</p>
 
