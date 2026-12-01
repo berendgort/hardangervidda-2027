@@ -490,6 +490,53 @@
       background: var(--ember);
     }
 
+    .spec-wrap {
+      margin: 0.8rem 0 0.9rem;
+      box-shadow: none;
+      border-color: var(--line);
+    }
+
+    .spec-table {
+      font-size: 0.9rem;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 0.55rem 0.9rem;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    .spec-table tr:last-child th,
+    .spec-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .spec-table th {
+      width: 118px;
+      text-align: left;
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 700;
+      background: var(--snow-subtle, #f5f8fa);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 600px) {
+      .spec-table th {
+        width: 92px;
+        font-size: 0.68rem;
+        white-space: normal;
+      }
+
+      .spec-table th,
+      .spec-table td {
+        padding: 0.5rem 0.6rem;
+      }
+    }
+
     .car-1-card .badge {
       margin-bottom: 0.5rem;
     }
@@ -1931,13 +1978,39 @@
 
       <div class="info-card highlight" style="margin-bottom: 1.5rem;">
         <span class="badge ember">Booked &middot; Berend + Dienke</span>
-        <h4>Gin quiver from Kiteskolen &mdash; Marabou2 10 + 8, Shaman 6 + 4, 3&ndash;10 April</h4>
-        <p><strong>One shared quiver for the two of us:</strong> Gin Marabou2 10 m and 8 m, Gin Shaman 6 m and 4 m, plus 2 bars. We bring our own harnesses, skis and helmets.</p>
-        <ul>
-          <li><strong>How it was booked:</strong> the <a href="https://kiteskolen.no/destinasjoner/kitekurs-hardangervidda/">Kiteskolen Hardangervidda form</a>, course type <em>"annet kurs"</em>, first day 3 April, 2 participants. Delivered to Haugast&oslash;l, so no detour on the drive up.</li>
-          <li><strong>Price:</strong> 7,500 NOK for the week plus 500 NOK delivery, about &euro;740 for the two of us (&euro;370 each), and a 5,000 NOK deposit that comes back. Damage capped at 5,000 NOK.</li>
-          <li><strong>Extras:</strong> a light-wind tube kite can be added during the week if the snow turns soft, and Helge helps pick spots by phone each morning.</li>
-        </ul>
+        <h4>Gin quiver from Kiteskolen, 3&ndash;10 April</h4>
+        <p class="meta-text">One shared set for the two of us, delivered to Haugast&oslash;l for the week.</p>
+        <div class="table-wrap spec-wrap">
+          <table class="data-table spec-table">
+            <tbody>
+              <tr>
+                <th>Kites</th>
+                <td>Marabou2 10 m + 8 m &middot; Shaman 6 m + 4 m</td>
+              </tr>
+              <tr>
+                <th>Bars</th>
+                <td>2 &times; 5-line Gin, fit both 4- and 5-line kites</td>
+              </tr>
+              <tr>
+                <th>We bring</th>
+                <td>Harnesses, skis, boots, helmets</td>
+              </tr>
+              <tr>
+                <th>Cost</th>
+                <td>7,500 NOK + 500 NOK delivery &middot; <strong>about &euro;740 for two, &euro;370 each</strong></td>
+              </tr>
+              <tr>
+                <th>Deposit</th>
+                <td>5,000 NOK, refunded after the kit comes back &middot; damage capped at 5,000 NOK</td>
+              </tr>
+              <tr>
+                <th>Booked</th>
+                <td>Kiteskolen form, <em>"annet kurs"</em>, first day 3 April, 2 participants</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="meta-text" style="margin-bottom: 0;">A light-wind tube kite can be added mid-week if the snow turns soft, and Helge gives spot advice by phone each morning.</p>
       </div>
 
       <p class="pane-lead">Verified local providers offering dedicated foil quivers, all-in weekly packages, tube kites, and ski delivery.</p>
